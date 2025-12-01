@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.5" tiledversion="2021.03.23" orientation="orthogonal" renderorder="right-down" width="20" height="12" tilewidth="18" tileheight="18" infinite="0" nextlayerid="7" nextobjectid="27">
+ <tileset firstgid="1" source="tileset.tsx"/>
+ <layer id="1" name="walls" width="20" height="12">
+  <data encoding="csv">
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,0,0,0,0,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,0,0,0,0,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,0,0,0,0,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,0,0,0,0,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+</data>
+ </layer>
+ <layer id="2" name="background" width="20" height="12">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,2,3,2,3,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,3,4,4,2,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,2,4,4,3,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,3,2,3,2,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="5" name="circles">
+  <object id="13" name="checkpoint" x="148.5" y="58.5" width="9" height="9"/>
+ </objectgroup>
+ <objectgroup id="6" name="final_area">
+  <object id="14" name="final_area" x="162" y="90" width="36" height="36"/>
+ </objectgroup>
+ <objectgroup id="4" name="player">
+  <object id="1" name="player" x="175" y="103" width="10" height="10"/>
+  <object id="16" name="circle" type="R" x="166.5" y="76.5" width="9" height="9">
+   <properties>
+    <property name="clockwise" type="bool" value="true"/>
+    <property name="max_x" type="float" value="202.5"/>
+    <property name="max_y" type="float" value="130.5"/>
+    <property name="min_x" type="float" value="148.5"/>
+    <property name="min_y" type="float" value="76.5"/>
+    <property name="speed" type="int" value="150"/>
+    <property name="vx" type="int" value="1"/>
+    <property name="vy" type="int" value="0"/>
+   </properties>
+  </object>
+  <object id="17" name="circle" type="R" x="184.5" y="76.5" width="9" height="9">
+   <properties>
+    <property name="clockwise" type="bool" value="true"/>
+    <property name="max_x" type="float" value="202.5"/>
+    <property name="max_y" type="float" value="130.5"/>
+    <property name="min_x" type="float" value="148.5"/>
+    <property name="min_y" type="float" value="76.5"/>
+    <property name="speed" type="int" value="150"/>
+    <property name="vx" type="int" value="1"/>
+    <property name="vy" type="int" value="0"/>
+   </properties>
+  </object>
+  <object id="18" name="circle" type="R" x="202.5" y="76.5" width="9" height="9">
+   <properties>
+    <property name="clockwise" type="bool" value="true"/>
+    <property name="max_x" type="float" value="202.5"/>
+    <property name="max_y" type="float" value="130.5"/>
+    <property name="min_x" type="float" value="148.5"/>
+    <property name="min_y" type="float" value="76.5"/>
+    <property name="speed" type="int" value="150"/>
+    <property name="vx" type="int" value="1"/>
+    <property name="vy" type="int" value="0"/>
+   </properties>
+  </object>
+  <object id="19" name="circle" type="R" x="202.5" y="94.5" width="9" height="9">
+   <properties>
+    <property name="clockwise" type="bool" value="true"/>
+    <property name="max_x" type="float" value="202.5"/>
+    <property name="max_y" type="float" value="130.5"/>
+    <property name="min_x" type="float" value="148.5"/>
+    <property name="min_y" type="float" value="76.5"/>
+    <property name="speed" type="int" value="150"/>
+    <property name="vx" type="int" value="0"/>
+    <property name="vy" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="20" name="circle" type="R" x="202.5" y="112.5" width="9" height="9">
+   <properties>
+    <property name="clockwise" type="bool" value="true"/>
+    <property name="max_x" type="float" value="202.5"/>
+    <property name="max_y" type="float" value="130.5"/>
+    <property name="min_x" type="float" value="148.5"/>
+    <property name="min_y" type="float" value="76.5"/>
+    <property name="speed" type="int" value="150"/>
+    <property name="vx" type="int" value="0"/>
+    <property name="vy" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="21" name="circle" type="R" x="202.5" y="130.5" width="9" height="9">
+   <properties>
+    <property name="clockwise" type="bool" value="true"/>
+    <property name="max_x" type="float" value="202.5"/>
+    <property name="max_y" type="float" value="130.5"/>
+    <property name="min_x" type="float" value="148.5"/>
+    <property name="min_y" type="float" value="76.5"/>
+    <property name="speed" type="int" value="150"/>
+    <property name="vx" type="int" value="0"/>
+    <property name="vy" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="22" name="circle" type="R" x="184.5" y="130.5" width="9" height="9">
+   <properties>
+    <property name="clockwise" type="bool" value="true"/>
+    <property name="max_x" type="float" value="202.5"/>
+    <property name="max_y" type="float" value="130.5"/>
+    <property name="min_x" type="float" value="148.5"/>
+    <property name="min_y" type="float" value="76.5"/>
+    <property name="speed" type="int" value="150"/>
+    <property name="vx" type="int" value="-1"/>
+    <property name="vy" type="int" value="0"/>
+   </properties>
+  </object>
+  <object id="23" name="circle" type="R" x="166.5" y="130.5" width="9" height="9">
+   <properties>
+    <property name="clockwise" type="bool" value="true"/>
+    <property name="max_x" type="float" value="202.5"/>
+    <property name="max_y" type="float" value="130.5"/>
+    <property name="min_x" type="float" value="148.5"/>
+    <property name="min_y" type="float" value="76.5"/>
+    <property name="speed" type="int" value="150"/>
+    <property name="vx" type="int" value="-1"/>
+    <property name="vy" type="int" value="0"/>
+   </properties>
+  </object>
+  <object id="24" name="circle" type="R" x="148.5" y="130.5" width="9" height="9">
+   <properties>
+    <property name="clockwise" type="bool" value="true"/>
+    <property name="max_x" type="float" value="202.5"/>
+    <property name="max_y" type="float" value="130.5"/>
+    <property name="min_x" type="float" value="148.5"/>
+    <property name="min_y" type="float" value="76.5"/>
+    <property name="speed" type="int" value="150"/>
+    <property name="vx" type="int" value="-1"/>
+    <property name="vy" type="int" value="0"/>
+   </properties>
+  </object>
+  <object id="25" name="circle" type="R" x="148.5" y="112.5" width="9" height="9">
+   <properties>
+    <property name="clockwise" type="bool" value="true"/>
+    <property name="max_x" type="float" value="202.5"/>
+    <property name="max_y" type="float" value="130.5"/>
+    <property name="min_x" type="float" value="148.5"/>
+    <property name="min_y" type="float" value="76.5"/>
+    <property name="speed" type="int" value="150"/>
+    <property name="vx" type="int" value="0"/>
+    <property name="vy" type="int" value="-1"/>
+   </properties>
+  </object>
+  <object id="26" name="circle" type="R" x="148.5" y="94.5" width="9" height="9">
+   <properties>
+    <property name="clockwise" type="bool" value="true"/>
+    <property name="max_x" type="float" value="202.5"/>
+    <property name="max_y" type="float" value="130.5"/>
+    <property name="min_x" type="float" value="148.5"/>
+    <property name="min_y" type="float" value="76.5"/>
+    <property name="speed" type="int" value="150"/>
+    <property name="vx" type="int" value="0"/>
+    <property name="vy" type="int" value="-1"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>

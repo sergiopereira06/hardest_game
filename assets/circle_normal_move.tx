@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<template>
+ <object name="circle" type="N" width="9" height="9">
+  <properties>
+   <property name="max_x" type="float" value="256.5"/>
+   <property name="max_y" type="float" value="0"/>
+   <property name="min_x" type="float" value="94.5"/>
+   <property name="min_y" type="float" value="0"/>
+   <property name="speed" type="int" value="300"/>
+   <property name="vx" type="int" value="1"/>
+   <property name="vy" type="int" value="0"/>
+  </properties>
+ </object>
+</template>

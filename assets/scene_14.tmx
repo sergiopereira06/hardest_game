@@ -1,0 +1,470 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.5" tiledversion="2021.03.23" orientation="orthogonal" renderorder="right-down" width="20" height="12" tilewidth="18" tileheight="18" infinite="0" nextlayerid="6" nextobjectid="89">
+ <tileset firstgid="1" source="tileset.tsx"/>
+ <layer id="1" name="walls" width="20" height="12">
+  <data encoding="csv">
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,1,
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+</data>
+ </layer>
+ <layer id="2" name="background" width="20" height="12">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,4,4,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,4,4,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,4,4,0,
+0,4,4,4,2,3,2,3,2,3,2,3,2,3,2,3,2,3,2,0,
+0,4,4,4,3,2,3,2,3,2,3,2,3,2,3,2,3,2,3,0,
+0,4,4,4,2,3,2,3,2,3,2,3,2,3,2,3,2,3,2,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="3" name="player">
+  <object id="1" name="player" x="40" y="130" width="10" height="10"/>
+ </objectgroup>
+ <objectgroup id="5" name="circles">
+  <object id="47" name="circle" type="T" x="94.5" y="110.5" width="9" height="9">
+   <properties>
+    <property name="center_x" type="float" value="99"/>
+    <property name="center_y" type="float" value="135"/>
+    <property name="reverse" type="bool" value="false"/>
+    <property name="speed" type="float" value="-0.03"/>
+    <property name="time" type="float" value="2"/>
+    <property name="timer" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="48" name="circle" type="T" x="94.5" y="120.5" width="9" height="9">
+   <properties>
+    <property name="center_x" type="float" value="99"/>
+    <property name="center_y" type="float" value="135"/>
+    <property name="reverse" type="bool" value="false"/>
+    <property name="speed" type="float" value="-0.03"/>
+    <property name="time" type="float" value="2"/>
+    <property name="timer" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="49" name="circle" type="T" x="94.5" y="130.5" width="9" height="9">
+   <properties>
+    <property name="center_x" type="float" value="99"/>
+    <property name="center_y" type="float" value="135"/>
+    <property name="reverse" type="bool" value="false"/>
+    <property name="speed" type="float" value="-0.03"/>
+    <property name="time" type="float" value="2"/>
+    <property name="timer" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="50" name="circle" type="T" x="94.5" y="140.5" width="9" height="9">
+   <properties>
+    <property name="center_x" type="float" value="99"/>
+    <property name="center_y" type="float" value="135"/>
+    <property name="reverse" type="bool" value="false"/>
+    <property name="speed" type="float" value="-0.03"/>
+    <property name="time" type="float" value="2"/>
+    <property name="timer" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="51" name="circle" type="T" x="94.5" y="150.5" width="9" height="9">
+   <properties>
+    <property name="center_x" type="float" value="99"/>
+    <property name="center_y" type="float" value="135"/>
+    <property name="reverse" type="bool" value="false"/>
+    <property name="speed" type="float" value="-0.03"/>
+    <property name="time" type="float" value="2"/>
+    <property name="timer" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="52" name="circle" type="T" x="104.5" y="130.5" width="9" height="9">
+   <properties>
+    <property name="center_x" type="float" value="99"/>
+    <property name="center_y" type="float" value="135"/>
+    <property name="reverse" type="bool" value="false"/>
+    <property name="speed" type="float" value="-0.03"/>
+    <property name="time" type="float" value="2"/>
+    <property name="timer" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="53" name="circle" type="T" x="114.5" y="130.5" width="9" height="9">
+   <properties>
+    <property name="center_x" type="float" value="99"/>
+    <property name="center_y" type="float" value="135"/>
+    <property name="reverse" type="bool" value="false"/>
+    <property name="speed" type="float" value="-0.03"/>
+    <property name="time" type="float" value="2"/>
+    <property name="timer" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="54" name="circle" type="T" x="84.5" y="130.5" width="9" height="9">
+   <properties>
+    <property name="center_x" type="float" value="99"/>
+    <property name="center_y" type="float" value="135"/>
+    <property name="reverse" type="bool" value="false"/>
+    <property name="speed" type="float" value="-0.03"/>
+    <property name="time" type="float" value="2"/>
+    <property name="timer" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="55" name="circle" type="T" x="74.5" y="130.5" width="9" height="9">
+   <properties>
+    <property name="center_x" type="float" value="99"/>
+    <property name="center_y" type="float" value="135"/>
+    <property name="reverse" type="bool" value="false"/>
+    <property name="speed" type="float" value="-0.03"/>
+    <property name="time" type="float" value="2"/>
+    <property name="timer" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="56" name="circle" type="T" x="166.5" y="150.5" width="9" height="9">
+   <properties>
+    <property name="center_x" type="float" value="171"/>
+    <property name="center_y" type="float" value="135"/>
+    <property name="reverse" type="bool" value="false"/>
+    <property name="speed" type="float" value="-0.03"/>
+    <property name="time" type="float" value="2"/>
+    <property name="timer" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="57" name="circle" type="T" x="166.5" y="140.5" width="9" height="9">
+   <properties>
+    <property name="center_x" type="float" value="171"/>
+    <property name="center_y" type="float" value="135"/>
+    <property name="reverse" type="bool" value="false"/>
+    <property name="speed" type="float" value="-0.03"/>
+    <property name="time" type="float" value="2"/>
+    <property name="timer" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="58" name="circle" type="T" x="146.5" y="130.5" width="9" height="9">
+   <properties>
+    <property name="center_x" type="float" value="171"/>
+    <property name="center_y" type="float" value="135"/>
+    <property name="reverse" type="bool" value="false"/>
+    <property name="speed" type="float" value="-0.03"/>
+    <property name="time" type="float" value="2"/>
+    <property name="timer" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="59" name="circle" type="T" x="156.5" y="130.5" width="9" height="9">
+   <properties>
+    <property name="center_x" type="float" value="171"/>
+    <property name="center_y" type="float" value="135"/>
+    <property name="reverse" type="bool" value="false"/>
+    <property name="speed" type="float" value="-0.03"/>
+    <property name="time" type="float" value="2"/>
+    <property name="timer" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="60" name="circle" type="T" x="186.5" y="130.5" width="9" height="9">
+   <properties>
+    <property name="center_x" type="float" value="171"/>
+    <property name="center_y" type="float" value="135"/>
+    <property name="reverse" type="bool" value="false"/>
+    <property name="speed" type="float" value="-0.03"/>
+    <property name="time" type="float" value="2"/>
+    <property name="timer" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="61" name="circle" type="T" x="176.5" y="130.5" width="9" height="9">
+   <properties>
+    <property name="center_x" type="float" value="171"/>
+    <property name="center_y" type="float" value="135"/>
+    <property name="reverse" type="bool" value="false"/>
+    <property name="speed" type="float" value="-0.03"/>
+    <property name="time" type="float" value="2"/>
+    <property name="timer" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="62" name="circle" type="T" x="166.5" y="130.5" width="9" height="9">
+   <properties>
+    <property name="center_x" type="float" value="171"/>
+    <property name="center_y" type="float" value="135"/>
+    <property name="reverse" type="bool" value="false"/>
+    <property name="speed" type="float" value="-0.03"/>
+    <property name="time" type="float" value="2"/>
+    <property name="timer" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="63" name="circle" type="T" x="166.5" y="120.5" width="9" height="9">
+   <properties>
+    <property name="center_x" type="float" value="171"/>
+    <property name="center_y" type="float" value="135"/>
+    <property name="reverse" type="bool" value="false"/>
+    <property name="speed" type="float" value="-0.03"/>
+    <property name="time" type="float" value="2"/>
+    <property name="timer" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="64" name="circle" type="T" x="166.5" y="110.5" width="9" height="9">
+   <properties>
+    <property name="center_x" type="float" value="171"/>
+    <property name="center_y" type="float" value="135"/>
+    <property name="reverse" type="bool" value="false"/>
+    <property name="speed" type="float" value="-0.03"/>
+    <property name="time" type="float" value="2"/>
+    <property name="timer" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="65" name="circle" type="T" x="238.5" y="150.5" width="9" height="9">
+   <properties>
+    <property name="center_x" type="float" value="243"/>
+    <property name="center_y" type="float" value="135"/>
+    <property name="reverse" type="bool" value="false"/>
+    <property name="speed" type="float" value="-0.03"/>
+    <property name="time" type="float" value="2"/>
+    <property name="timer" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="66" name="circle" type="T" x="238.5" y="140.5" width="9" height="9">
+   <properties>
+    <property name="center_x" type="float" value="243"/>
+    <property name="center_y" type="float" value="135"/>
+    <property name="reverse" type="bool" value="false"/>
+    <property name="speed" type="float" value="-0.03"/>
+    <property name="time" type="float" value="2"/>
+    <property name="timer" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="67" name="circle" type="T" x="238.5" y="130.5" width="9" height="9">
+   <properties>
+    <property name="center_x" type="float" value="243"/>
+    <property name="center_y" type="float" value="135"/>
+    <property name="reverse" type="bool" value="false"/>
+    <property name="speed" type="float" value="-0.03"/>
+    <property name="time" type="float" value="2"/>
+    <property name="timer" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="68" name="circle" type="T" x="248.5" y="130.5" width="9" height="9">
+   <properties>
+    <property name="center_x" type="float" value="243"/>
+    <property name="center_y" type="float" value="135"/>
+    <property name="reverse" type="bool" value="false"/>
+    <property name="speed" type="float" value="-0.03"/>
+    <property name="time" type="float" value="2"/>
+    <property name="timer" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="69" name="circle" type="T" x="258.5" y="130.5" width="9" height="9">
+   <properties>
+    <property name="center_x" type="float" value="243"/>
+    <property name="center_y" type="float" value="135"/>
+    <property name="reverse" type="bool" value="false"/>
+    <property name="speed" type="float" value="-0.03"/>
+    <property name="time" type="float" value="2"/>
+    <property name="timer" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="70" name="circle" type="T" x="228.5" y="130.5" width="9" height="9">
+   <properties>
+    <property name="center_x" type="float" value="243"/>
+    <property name="center_y" type="float" value="135"/>
+    <property name="reverse" type="bool" value="false"/>
+    <property name="speed" type="float" value="-0.03"/>
+    <property name="time" type="float" value="2"/>
+    <property name="timer" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="71" name="circle" type="T" x="218.5" y="130.5" width="9" height="9">
+   <properties>
+    <property name="center_x" type="float" value="243"/>
+    <property name="center_y" type="float" value="135"/>
+    <property name="reverse" type="bool" value="false"/>
+    <property name="speed" type="float" value="-0.03"/>
+    <property name="time" type="float" value="2"/>
+    <property name="timer" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="72" name="circle" type="T" x="238.5" y="120.5" width="9" height="9">
+   <properties>
+    <property name="center_x" type="float" value="243"/>
+    <property name="center_y" type="float" value="135"/>
+    <property name="reverse" type="bool" value="false"/>
+    <property name="speed" type="float" value="-0.03"/>
+    <property name="time" type="float" value="2"/>
+    <property name="timer" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="73" name="circle" type="T" x="238.5" y="110.5" width="9" height="9">
+   <properties>
+    <property name="center_x" type="float" value="243"/>
+    <property name="center_y" type="float" value="135"/>
+    <property name="reverse" type="bool" value="false"/>
+    <property name="speed" type="float" value="-0.03"/>
+    <property name="time" type="float" value="2"/>
+    <property name="timer" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="74" name="circle" type="T" x="310.5" y="150.5" width="9" height="9">
+   <properties>
+    <property name="center_x" type="float" value="315"/>
+    <property name="center_y" type="float" value="135"/>
+    <property name="reverse" type="bool" value="false"/>
+    <property name="speed" type="float" value="-0.03"/>
+    <property name="time" type="float" value="2"/>
+    <property name="timer" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="75" name="circle" type="T" x="310.5" y="140.5" width="9" height="9">
+   <properties>
+    <property name="center_x" type="float" value="315"/>
+    <property name="center_y" type="float" value="135"/>
+    <property name="reverse" type="bool" value="false"/>
+    <property name="speed" type="float" value="-0.03"/>
+    <property name="time" type="float" value="2"/>
+    <property name="timer" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="76" name="circle" type="T" x="290.5" y="130.5" width="9" height="9">
+   <properties>
+    <property name="center_x" type="float" value="315"/>
+    <property name="center_y" type="float" value="135"/>
+    <property name="reverse" type="bool" value="false"/>
+    <property name="speed" type="float" value="-0.03"/>
+    <property name="time" type="float" value="2"/>
+    <property name="timer" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="77" name="circle" type="T" x="300.5" y="130.5" width="9" height="9">
+   <properties>
+    <property name="center_x" type="float" value="315"/>
+    <property name="center_y" type="float" value="135"/>
+    <property name="reverse" type="bool" value="false"/>
+    <property name="speed" type="float" value="-0.03"/>
+    <property name="time" type="float" value="2"/>
+    <property name="timer" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="78" name="circle" type="T" x="330.5" y="130.5" width="9" height="9">
+   <properties>
+    <property name="center_x" type="float" value="315"/>
+    <property name="center_y" type="float" value="135"/>
+    <property name="reverse" type="bool" value="false"/>
+    <property name="speed" type="float" value="-0.03"/>
+    <property name="time" type="float" value="2"/>
+    <property name="timer" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="79" name="circle" type="T" x="320.5" y="130.5" width="9" height="9">
+   <properties>
+    <property name="center_x" type="float" value="315"/>
+    <property name="center_y" type="float" value="135"/>
+    <property name="reverse" type="bool" value="false"/>
+    <property name="speed" type="float" value="-0.03"/>
+    <property name="time" type="float" value="2"/>
+    <property name="timer" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="80" name="circle" type="T" x="310.5" y="130.5" width="9" height="9">
+   <properties>
+    <property name="center_x" type="float" value="315"/>
+    <property name="center_y" type="float" value="135"/>
+    <property name="reverse" type="bool" value="false"/>
+    <property name="speed" type="float" value="-0.03"/>
+    <property name="time" type="float" value="2"/>
+    <property name="timer" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="81" name="circle" type="T" x="310.5" y="120.5" width="9" height="9">
+   <properties>
+    <property name="center_x" type="float" value="315"/>
+    <property name="center_y" type="float" value="135"/>
+    <property name="reverse" type="bool" value="false"/>
+    <property name="speed" type="float" value="-0.03"/>
+    <property name="time" type="float" value="2"/>
+    <property name="timer" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="82" name="circle" type="T" x="310.5" y="110.5" width="9" height="9">
+   <properties>
+    <property name="center_x" type="float" value="315"/>
+    <property name="center_y" type="float" value="135"/>
+    <property name="reverse" type="bool" value="false"/>
+    <property name="speed" type="float" value="-0.03"/>
+    <property name="time" type="float" value="2"/>
+    <property name="timer" type="bool" value="false"/>
+   </properties>
+  </object>
+  <object id="83" name="circle" type="N" x="130.5" y="125.5" width="9" height="9">
+   <properties>
+    <property name="max_x" type="float" value="0"/>
+    <property name="max_y" type="float" value="143"/>
+    <property name="min_x" type="float" value="0"/>
+    <property name="min_y" type="float" value="108"/>
+    <property name="speed" type="int" value="150"/>
+    <property name="vx" type="int" value="0"/>
+    <property name="vy" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="84" name="circle" type="N" x="130.5" y="135.5" width="9" height="9">
+   <properties>
+    <property name="max_x" type="float" value="0"/>
+    <property name="max_y" type="float" value="153"/>
+    <property name="min_x" type="float" value="0"/>
+    <property name="min_y" type="float" value="118"/>
+    <property name="speed" type="int" value="150"/>
+    <property name="vx" type="int" value="0"/>
+    <property name="vy" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="85" name="circle" type="N" x="202.5" y="125.5" width="9" height="9">
+   <properties>
+    <property name="max_x" type="float" value="0"/>
+    <property name="max_y" type="float" value="143"/>
+    <property name="min_x" type="float" value="0"/>
+    <property name="min_y" type="float" value="108"/>
+    <property name="speed" type="int" value="150"/>
+    <property name="vx" type="int" value="0"/>
+    <property name="vy" type="int" value="-1"/>
+   </properties>
+  </object>
+  <object id="86" name="circle" type="N" x="202.5" y="135.5" width="9" height="9">
+   <properties>
+    <property name="max_x" type="float" value="0"/>
+    <property name="max_y" type="float" value="153"/>
+    <property name="min_x" type="float" value="0"/>
+    <property name="min_y" type="float" value="118"/>
+    <property name="speed" type="int" value="150"/>
+    <property name="vx" type="int" value="0"/>
+    <property name="vy" type="int" value="-1"/>
+   </properties>
+  </object>
+  <object id="87" name="circle" type="N" x="274.5" y="135.5" width="9" height="9">
+   <properties>
+    <property name="max_x" type="float" value="0"/>
+    <property name="max_y" type="float" value="153"/>
+    <property name="min_x" type="float" value="0"/>
+    <property name="min_y" type="float" value="118"/>
+    <property name="speed" type="int" value="150"/>
+    <property name="vx" type="int" value="0"/>
+    <property name="vy" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="88" name="circle" type="N" x="274.5" y="125.5" width="9" height="9">
+   <properties>
+    <property name="max_x" type="float" value="0"/>
+    <property name="max_y" type="float" value="143"/>
+    <property name="min_x" type="float" value="0"/>
+    <property name="min_y" type="float" value="108"/>
+    <property name="speed" type="int" value="150"/>
+    <property name="vx" type="int" value="0"/>
+    <property name="vy" type="int" value="1"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="4" name="final_area">
+  <object id="2" name="final_area" x="288" y="54" width="54" height="54"/>
+ </objectgroup>
+</map>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.5" tiledversion="2021.03.23" orientation="orthogonal" renderorder="right-down" width="20" height="12" tilewidth="18" tileheight="18" infinite="0" nextlayerid="8" nextobjectid="12">
+ <tileset firstgid="1" source="tileset.tsx"/>
+ <layer id="1" name="background" width="20" height="12">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,4,4,4,0,4,0,0,0,0,0,0,0,0,2,3,4,4,4,0,
+0,4,4,4,0,2,3,2,3,2,3,2,3,2,3,0,4,4,4,0,
+0,4,4,4,0,3,2,3,2,3,2,3,2,3,2,0,4,4,4,0,
+0,4,4,4,0,2,3,2,3,2,3,2,3,2,3,0,4,4,4,0,
+0,4,4,4,0,3,2,3,2,3,2,3,2,3,2,0,4,4,4,0,
+0,4,4,4,3,2,0,0,0,0,0,0,0,0,0,0,4,4,4,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="2" name="walls" width="20" height="12">
+  <data encoding="csv">
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,0,0,0,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,1,
+1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,
+1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,
+1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,
+1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,
+1,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1,0,0,0,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+</data>
+ </layer>
+ <objectgroup id="5" name="player">
+  <object id="1" name="player" x="40" y="56" width="10" height="10"/>
+ </objectgroup>
+ <objectgroup id="7" name="circles">
+  <object id="8" name="circle" type="N" x="175.5" y="94.5" width="9" height="9">
+   <properties>
+    <property name="max_x" type="float" value="256.5"/>
+    <property name="max_y" type="float" value="0"/>
+    <property name="min_x" type="float" value="94.5"/>
+    <property name="min_y" type="float" value="0"/>
+    <property name="speed" type="int" value="300"/>
+    <property name="vx" type="int" value="-1"/>
+    <property name="vy" type="int" value="0"/>
+   </properties>
+  </object>
+  <object id="9" name="circle" type="N" x="175.5" y="112.5" width="9" height="9">
+   <properties>
+    <property name="max_x" type="float" value="256.5"/>
+    <property name="max_y" type="float" value="0"/>
+    <property name="min_x" type="float" value="94.5"/>
+    <property name="min_y" type="float" value="0"/>
+    <property name="speed" type="int" value="300"/>
+    <property name="vx" type="int" value="1"/>
+    <property name="vy" type="int" value="0"/>
+   </properties>
+  </object>
+  <object id="10" name="circle" type="N" x="175.5" y="130.5" width="9" height="9">
+   <properties>
+    <property name="max_x" type="float" value="256.5"/>
+    <property name="max_y" type="float" value="0"/>
+    <property name="min_x" type="float" value="94.5"/>
+    <property name="min_y" type="float" value="0"/>
+    <property name="speed" type="int" value="300"/>
+    <property name="vx" type="int" value="-1"/>
+    <property name="vy" type="int" value="0"/>
+   </properties>
+  </object>
+  <object id="11" name="circle" type="N" x="175.5" y="76.5" width="9" height="9">
+   <properties>
+    <property name="max_x" type="float" value="256.5"/>
+    <property name="max_y" type="float" value="0"/>
+    <property name="min_x" type="float" value="94.5"/>
+    <property name="min_y" type="float" value="0"/>
+    <property name="speed" type="int" value="300"/>
+    <property name="vx" type="int" value="1"/>
+    <property name="vy" type="int" value="0"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="6" name="final_area">
+  <object id="2" name="final_area" x="288" y="54" width="54" height="108"/>
+ </objectgroup>
+</map>

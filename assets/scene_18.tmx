@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.5" tiledversion="2021.03.23" orientation="orthogonal" renderorder="right-down" width="20" height="12" tilewidth="18" tileheight="18" infinite="0" nextlayerid="6" nextobjectid="90">
+ <tileset firstgid="1" source="tileset.tsx"/>
+ <layer id="1" name="walls" width="20" height="12">
+  <data encoding="csv">
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,
+1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,
+1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,
+1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+</data>
+ </layer>
+ <layer id="2" name="background" width="20" height="12">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,3,2,3,2,3,2,3,2,3,2,0,0,0,0,0,
+0,0,0,4,4,2,3,2,3,2,3,2,3,2,3,4,4,0,0,0,
+0,0,0,4,4,3,2,3,2,3,2,3,2,3,2,4,4,0,0,0,
+0,0,0,0,0,2,3,2,3,2,3,2,3,2,3,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="3" name="player">
+  <object id="1" name="player" x="67" y="103" width="10" height="10"/>
+ </objectgroup>
+ <objectgroup id="4" name="final_area">
+  <object id="2" name="final_area" x="270" y="90" width="36" height="36"/>
+ </objectgroup>
+ <objectgroup id="5" name="circles">
+  <object id="13" name="checkpoint" x="94.5" y="76.5" width="9" height="9"/>
+  <object id="14" name="checkpoint" x="94.5" y="94.5" width="9" height="9"/>
+  <object id="15" name="checkpoint" x="94.5" y="112.5" width="9" height="9"/>
+  <object id="16" name="checkpoint" x="94.5" y="130.5" width="9" height="9"/>
+  <object id="17" name="checkpoint" x="112.5" y="130.5" width="9" height="9"/>
+  <object id="18" name="checkpoint" x="112.5" y="112.5" width="9" height="9"/>
+  <object id="19" name="checkpoint" x="112.5" y="94.5" width="9" height="9"/>
+  <object id="20" name="checkpoint" x="112.5" y="76.5" width="9" height="9"/>
+  <object id="21" name="checkpoint" x="130.5" y="130.5" width="9" height="9"/>
+  <object id="22" name="checkpoint" x="130.5" y="112.5" width="9" height="9"/>
+  <object id="23" name="checkpoint" x="130.5" y="94.5" width="9" height="9"/>
+  <object id="24" name="checkpoint" x="130.5" y="76.5" width="9" height="9"/>
+  <object id="25" name="checkpoint" x="148.5" y="130.5" width="9" height="9"/>
+  <object id="26" name="checkpoint" x="148.5" y="112.5" width="9" height="9"/>
+  <object id="27" name="checkpoint" x="148.5" y="94.5" width="9" height="9"/>
+  <object id="28" name="checkpoint" x="148.5" y="76.5" width="9" height="9"/>
+  <object id="29" name="checkpoint" x="166.5" y="130.5" width="9" height="9"/>
+  <object id="30" name="checkpoint" x="166.5" y="112.5" width="9" height="9"/>
+  <object id="31" name="checkpoint" x="166.5" y="94.5" width="9" height="9"/>
+  <object id="32" name="checkpoint" x="166.5" y="76.5" width="9" height="9"/>
+  <object id="33" name="checkpoint" x="184.5" y="130.5" width="9" height="9"/>
+  <object id="34" name="checkpoint" x="184.5" y="112.5" width="9" height="9"/>
+  <object id="35" name="checkpoint" x="184.5" y="94.5" width="9" height="9"/>
+  <object id="36" name="checkpoint" x="184.5" y="76.5" width="9" height="9"/>
+  <object id="37" name="checkpoint" x="202.5" y="130.5" width="9" height="9"/>
+  <object id="38" name="checkpoint" x="202.5" y="112.5" width="9" height="9"/>
+  <object id="39" name="checkpoint" x="202.5" y="94.5" width="9" height="9"/>
+  <object id="40" name="checkpoint" x="202.5" y="76.5" width="9" height="9"/>
+  <object id="41" name="checkpoint" x="220.5" y="130.5" width="9" height="9"/>
+  <object id="42" name="checkpoint" x="220.5" y="112.5" width="9" height="9"/>
+  <object id="43" name="checkpoint" x="220.5" y="94.5" width="9" height="9"/>
+  <object id="44" name="checkpoint" x="220.5" y="76.5" width="9" height="9"/>
+  <object id="45" name="checkpoint" x="238.5" y="130.5" width="9" height="9"/>
+  <object id="46" name="checkpoint" x="238.5" y="112.5" width="9" height="9"/>
+  <object id="47" name="checkpoint" x="238.5" y="94.5" width="9" height="9"/>
+  <object id="48" name="checkpoint" x="238.5" y="76.5" width="9" height="9"/>
+  <object id="49" name="checkpoint" x="256.5" y="130.5" width="9" height="9"/>
+  <object id="50" name="checkpoint" x="256.5" y="112.5" width="9" height="9"/>
+  <object id="51" name="checkpoint" x="256.5" y="94.5" width="9" height="9"/>
+  <object id="52" name="checkpoint" x="256.5" y="76.5" width="9" height="9"/>
+  <object id="53" name="checkpoint" x="247.5" y="121.5" width="9" height="9"/>
+  <object id="54" name="checkpoint" x="247.5" y="103.5" width="9" height="9"/>
+  <object id="55" name="checkpoint" x="247.5" y="85.5" width="9" height="9"/>
+  <object id="56" name="checkpoint" x="229.5" y="121.5" width="9" height="9"/>
+  <object id="57" name="checkpoint" x="229.5" y="103.5" width="9" height="9"/>
+  <object id="58" name="checkpoint" x="229.5" y="85.5" width="9" height="9"/>
+  <object id="59" name="checkpoint" x="211.5" y="121.5" width="9" height="9"/>
+  <object id="60" name="checkpoint" x="211.5" y="103.5" width="9" height="9"/>
+  <object id="61" name="checkpoint" x="211.5" y="85.5" width="9" height="9"/>
+  <object id="62" name="checkpoint" x="193.5" y="121.5" width="9" height="9"/>
+  <object id="63" name="checkpoint" x="193.5" y="103.5" width="9" height="9"/>
+  <object id="64" name="checkpoint" x="193.5" y="85.5" width="9" height="9"/>
+  <object id="65" name="checkpoint" x="175.5" y="121.5" width="9" height="9"/>
+  <object id="66" name="checkpoint" x="175.5" y="103.5" width="9" height="9"/>
+  <object id="67" name="checkpoint" x="175.5" y="85.5" width="9" height="9"/>
+  <object id="68" name="checkpoint" x="157.5" y="121.5" width="9" height="9"/>
+  <object id="69" name="checkpoint" x="157.5" y="103.5" width="9" height="9"/>
+  <object id="70" name="checkpoint" x="157.5" y="85.5" width="9" height="9"/>
+  <object id="71" name="checkpoint" x="139.5" y="121.5" width="9" height="9"/>
+  <object id="72" name="checkpoint" x="139.5" y="103.5" width="9" height="9"/>
+  <object id="73" name="checkpoint" x="139.5" y="85.5" width="9" height="9"/>
+  <object id="74" name="checkpoint" x="121.5" y="121.5" width="9" height="9"/>
+  <object id="75" name="checkpoint" x="121.5" y="103.5" width="9" height="9"/>
+  <object id="76" name="checkpoint" x="121.5" y="85.5" width="9" height="9"/>
+  <object id="77" name="checkpoint" x="103.5" y="121.5" width="9" height="9"/>
+  <object id="78" name="checkpoint" x="103.5" y="103.5" width="9" height="9"/>
+  <object id="79" name="checkpoint" x="103.5" y="85.5" width="9" height="9"/>
+  <object id="80" name="circle" type="N" x="238.5" y="103.5" width="9" height="9">
+   <properties>
+    <property name="max_x" type="float" value="0"/>
+    <property name="max_y" type="float" value="134.5"/>
+    <property name="min_x" type="float" value="0"/>
+    <property name="min_y" type="float" value="72.5"/>
+    <property name="speed" type="int" value="150"/>
+    <property name="vx" type="int" value="0"/>
+    <property name="vy" type="int" value="-1"/>
+   </properties>
+  </object>
+  <object id="81" name="circle" type="N" x="220.5" y="103.5" width="9" height="9">
+   <properties>
+    <property name="max_x" type="float" value="0"/>
+    <property name="max_y" type="float" value="134.5"/>
+    <property name="min_x" type="float" value="0"/>
+    <property name="min_y" type="float" value="72.5"/>
+    <property name="speed" type="int" value="150"/>
+    <property name="vx" type="int" value="0"/>
+    <property name="vy" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="82" name="circle" type="N" x="202.5" y="103.5" width="9" height="9">
+   <properties>
+    <property name="max_x" type="float" value="0"/>
+    <property name="max_y" type="float" value="134.5"/>
+    <property name="min_x" type="float" value="0"/>
+    <property name="min_y" type="float" value="72.5"/>
+    <property name="speed" type="int" value="150"/>
+    <property name="vx" type="int" value="0"/>
+    <property name="vy" type="int" value="-1"/>
+   </properties>
+  </object>
+  <object id="83" name="circle" type="N" x="184.5" y="103.5" width="9" height="9">
+   <properties>
+    <property name="max_x" type="float" value="0"/>
+    <property name="max_y" type="float" value="134.5"/>
+    <property name="min_x" type="float" value="0"/>
+    <property name="min_y" type="float" value="72.5"/>
+    <property name="speed" type="int" value="150"/>
+    <property name="vx" type="int" value="0"/>
+    <property name="vy" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="84" name="circle" type="N" x="166.5" y="103.5" width="9" height="9">
+   <properties>
+    <property name="max_x" type="float" value="0"/>
+    <property name="max_y" type="float" value="134.5"/>
+    <property name="min_x" type="float" value="0"/>
+    <property name="min_y" type="float" value="72.5"/>
+    <property name="speed" type="int" value="150"/>
+    <property name="vx" type="int" value="0"/>
+    <property name="vy" type="int" value="-1"/>
+   </properties>
+  </object>
+  <object id="85" name="circle" type="N" x="148.5" y="103.5" width="9" height="9">
+   <properties>
+    <property name="max_x" type="float" value="0"/>
+    <property name="max_y" type="float" value="134.5"/>
+    <property name="min_x" type="float" value="0"/>
+    <property name="min_y" type="float" value="72.5"/>
+    <property name="speed" type="int" value="150"/>
+    <property name="vx" type="int" value="0"/>
+    <property name="vy" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="86" name="circle" type="N" x="130.5" y="103.5" width="9" height="9">
+   <properties>
+    <property name="max_x" type="float" value="0"/>
+    <property name="max_y" type="float" value="134.5"/>
+    <property name="min_x" type="float" value="0"/>
+    <property name="min_y" type="float" value="72.5"/>
+    <property name="speed" type="int" value="150"/>
+    <property name="vx" type="int" value="0"/>
+    <property name="vy" type="int" value="-1"/>
+   </properties>
+  </object>
+  <object id="87" name="circle" type="N" x="112.5" y="103.5" width="9" height="9">
+   <properties>
+    <property name="max_x" type="float" value="0"/>
+    <property name="max_y" type="float" value="134.5"/>
+    <property name="min_x" type="float" value="0"/>
+    <property name="min_y" type="float" value="72.5"/>
+    <property name="speed" type="int" value="150"/>
+    <property name="vx" type="int" value="0"/>
+    <property name="vy" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="88" name="circle" type="N" x="94.5" y="103.5" width="9" height="9">
+   <properties>
+    <property name="max_x" type="float" value="0"/>
+    <property name="max_y" type="float" value="134.5"/>
+    <property name="min_x" type="float" value="0"/>
+    <property name="min_y" type="float" value="72.5"/>
+    <property name="speed" type="int" value="150"/>
+    <property name="vx" type="int" value="0"/>
+    <property name="vy" type="int" value="-1"/>
+   </properties>
+  </object>
+  <object id="89" name="circle" type="N" x="256.5" y="103.5" width="9" height="9">
+   <properties>
+    <property name="max_x" type="float" value="0"/>
+    <property name="max_y" type="float" value="134.5"/>
+    <property name="min_x" type="float" value="0"/>
+    <property name="min_y" type="float" value="72.5"/>
+    <property name="speed" type="int" value="150"/>
+    <property name="vx" type="int" value="0"/>
+    <property name="vy" type="int" value="1"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>

@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.5" tiledversion="2021.03.23" orientation="orthogonal" renderorder="right-down" width="20" height="12" tilewidth="18" tileheight="18" infinite="0" nextlayerid="7" nextobjectid="325">
+ <tileset firstgid="1" source="tileset.tsx"/>
+ <layer id="1" name="walls" width="20" height="12">
+  <data encoding="csv">
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,
+1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,
+1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+</data>
+ </layer>
+ <layer id="2" name="background" width="20" height="12">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,3,2,3,2,3,2,3,2,3,2,3,2,3,2,3,2,3,2,0,
+0,2,4,4,3,2,3,2,3,2,3,2,3,2,3,2,3,2,3,0,
+0,3,4,4,2,3,2,3,2,3,2,3,2,3,2,3,2,3,2,0,
+0,2,3,2,3,2,3,2,3,2,3,2,3,2,3,2,3,2,3,0,
+0,3,2,3,2,3,2,3,2,3,2,3,2,3,2,3,2,3,2,0,
+0,2,4,4,3,2,3,2,3,2,3,2,3,2,3,2,4,4,3,0,
+0,3,4,4,2,3,2,3,2,3,2,3,2,3,2,3,4,4,2,0,
+0,2,3,2,3,2,3,2,3,2,3,2,3,2,3,2,3,2,3,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="3" name="player">
+  <object id="1" name="player" type="0,0;0,1000" x="301" y="139" width="10" height="10"/>
+ </objectgroup>
+ <objectgroup id="6" name="circles">
+  <object id="4" name="circle" type="P" x="27" y="54" width="9" height="9"/>
+  <object id="5" name="circle" type="P" x="27" y="45" width="9" height="9"/>
+  <object id="6" name="circle" type="P" x="45" y="45" width="9" height="9"/>
+  <object id="7" name="circle" type="P" x="36" y="45" width="9" height="9"/>
+  <object id="8" name="circle" type="P" x="72" y="45" width="9" height="9"/>
+  <object id="9" name="circle" type="P" x="81" y="45" width="9" height="9"/>
+  <object id="10" name="circle" type="P" x="63" y="45" width="9" height="9"/>
+  <object id="11" name="circle" type="P" x="54" y="45" width="9" height="9"/>
+  <object id="12" name="circle" type="P" x="126" y="45" width="9" height="9"/>
+  <object id="13" name="circle" type="P" x="135" y="45" width="9" height="9"/>
+  <object id="14" name="circle" type="P" x="153" y="45" width="9" height="9"/>
+  <object id="15" name="circle" type="P" x="144" y="45" width="9" height="9"/>
+  <object id="16" name="circle" type="P" x="108" y="45" width="9" height="9"/>
+  <object id="17" name="circle" type="P" x="117" y="45" width="9" height="9"/>
+  <object id="18" name="circle" type="P" x="99" y="45" width="9" height="9"/>
+  <object id="19" name="circle" type="P" x="90" y="45" width="9" height="9"/>
+  <object id="20" name="circle" type="P" x="234" y="45" width="9" height="9"/>
+  <object id="21" name="circle" type="P" x="243" y="45" width="9" height="9"/>
+  <object id="22" name="circle" type="P" x="261" y="45" width="9" height="9"/>
+  <object id="23" name="circle" type="P" x="252" y="45" width="9" height="9"/>
+  <object id="24" name="circle" type="P" x="288" y="45" width="9" height="9"/>
+  <object id="25" name="circle" type="P" x="297" y="45" width="9" height="9"/>
+  <object id="26" name="circle" type="P" x="279" y="45" width="9" height="9"/>
+  <object id="27" name="circle" type="P" x="270" y="45" width="9" height="9"/>
+  <object id="28" name="circle" type="P" x="198" y="45" width="9" height="9"/>
+  <object id="29" name="circle" type="P" x="207" y="45" width="9" height="9"/>
+  <object id="30" name="circle" type="P" x="225" y="45" width="9" height="9"/>
+  <object id="31" name="circle" type="P" x="216" y="45" width="9" height="9"/>
+  <object id="32" name="circle" type="P" x="180" y="45" width="9" height="9"/>
+  <object id="33" name="circle" type="P" x="189" y="45" width="9" height="9"/>
+  <object id="34" name="circle" type="P" x="171" y="45" width="9" height="9"/>
+  <object id="35" name="circle" type="P" x="162" y="45" width="9" height="9"/>
+  <object id="36" name="circle" type="P" x="306" y="45" width="9" height="9"/>
+  <object id="37" name="circle" type="P" x="315" y="45" width="9" height="9"/>
+  <object id="38" name="circle" type="P" x="324" y="54" width="9" height="9"/>
+  <object id="39" name="circle" type="P" x="324" y="45" width="9" height="9"/>
+  <object id="40" name="circle" type="P" x="324" y="162" width="9" height="9"/>
+  <object id="41" name="circle" type="P" x="324" y="153" width="9" height="9"/>
+  <object id="42" name="circle" type="P" x="315" y="162" width="9" height="9"/>
+  <object id="43" name="circle" type="P" x="306" y="162" width="9" height="9"/>
+  <object id="44" name="circle" type="P" x="162" y="162" width="9" height="9"/>
+  <object id="45" name="circle" type="P" x="171" y="162" width="9" height="9"/>
+  <object id="46" name="circle" type="P" x="189" y="162" width="9" height="9"/>
+  <object id="47" name="circle" type="P" x="180" y="162" width="9" height="9"/>
+  <object id="48" name="circle" type="P" x="216" y="162" width="9" height="9"/>
+  <object id="49" name="circle" type="P" x="225" y="162" width="9" height="9"/>
+  <object id="50" name="circle" type="P" x="207" y="162" width="9" height="9"/>
+  <object id="51" name="circle" type="P" x="198" y="162" width="9" height="9"/>
+  <object id="52" name="circle" type="P" x="270" y="162" width="9" height="9"/>
+  <object id="53" name="circle" type="P" x="279" y="162" width="9" height="9"/>
+  <object id="54" name="circle" type="P" x="297" y="162" width="9" height="9"/>
+  <object id="55" name="circle" type="P" x="288" y="162" width="9" height="9"/>
+  <object id="56" name="circle" type="P" x="252" y="162" width="9" height="9"/>
+  <object id="57" name="circle" type="P" x="261" y="162" width="9" height="9"/>
+  <object id="58" name="circle" type="P" x="243" y="162" width="9" height="9"/>
+  <object id="59" name="circle" type="P" x="234" y="162" width="9" height="9"/>
+  <object id="60" name="circle" type="P" x="90" y="162" width="9" height="9"/>
+  <object id="61" name="circle" type="P" x="99" y="162" width="9" height="9"/>
+  <object id="62" name="circle" type="P" x="117" y="162" width="9" height="9"/>
+  <object id="63" name="circle" type="P" x="108" y="162" width="9" height="9"/>
+  <object id="64" name="circle" type="P" x="144" y="162" width="9" height="9"/>
+  <object id="65" name="circle" type="P" x="153" y="162" width="9" height="9"/>
+  <object id="66" name="circle" type="P" x="135" y="162" width="9" height="9"/>
+  <object id="67" name="circle" type="P" x="126" y="162" width="9" height="9"/>
+  <object id="68" name="circle" type="P" x="54" y="162" width="9" height="9"/>
+  <object id="69" name="circle" type="P" x="63" y="162" width="9" height="9"/>
+  <object id="70" name="circle" type="P" x="81" y="162" width="9" height="9"/>
+  <object id="71" name="circle" type="P" x="72" y="162" width="9" height="9"/>
+  <object id="72" name="circle" type="P" x="36" y="162" width="9" height="9"/>
+  <object id="73" name="circle" type="P" x="45" y="162" width="9" height="9"/>
+  <object id="74" name="circle" type="P" x="27" y="162" width="9" height="9"/>
+  <object id="75" name="circle" type="P" x="27" y="153" width="9" height="9"/>
+  <object id="76" name="circle" type="P" x="27" y="63" width="9" height="9"/>
+  <object id="77" name="circle" type="P" x="27" y="81" width="9" height="9"/>
+  <object id="78" name="circle" type="P" x="27" y="72" width="9" height="9"/>
+  <object id="79" name="circle" type="P" x="27" y="126" width="9" height="9"/>
+  <object id="80" name="circle" type="P" x="27" y="117" width="9" height="9"/>
+  <object id="81" name="circle" type="P" x="27" y="108" width="9" height="9"/>
+  <object id="82" name="circle" type="P" x="27" y="99" width="9" height="9"/>
+  <object id="83" name="circle" type="P" x="27" y="90" width="9" height="9"/>
+  <object id="84" name="circle" type="P" x="27" y="144" width="9" height="9"/>
+  <object id="85" name="circle" type="P" x="27" y="135" width="9" height="9"/>
+  <object id="86" name="circle" type="P" x="324" y="144" width="9" height="9"/>
+  <object id="87" name="circle" type="P" x="324" y="135" width="9" height="9"/>
+  <object id="88" name="circle" type="P" x="324" y="126" width="9" height="9"/>
+  <object id="89" name="circle" type="P" x="324" y="117" width="9" height="9"/>
+  <object id="90" name="circle" type="P" x="324" y="108" width="9" height="9"/>
+  <object id="91" name="circle" type="P" x="324" y="99" width="9" height="9"/>
+  <object id="92" name="circle" type="P" x="324" y="90" width="9" height="9"/>
+  <object id="93" name="circle" type="P" x="324" y="81" width="9" height="9"/>
+  <object id="94" name="circle" type="P" x="324" y="72" width="9" height="9"/>
+  <object id="95" name="circle" type="P" x="324" y="63" width="9" height="9"/>
+  <object id="110" name="circle" type="P" x="315" y="54" width="9" height="9"/>
+  <object id="111" name="circle" type="P" x="306" y="54" width="9" height="9"/>
+  <object id="112" name="circle" type="P" x="216" y="54" width="9" height="9"/>
+  <object id="113" name="circle" type="P" x="225" y="54" width="9" height="9"/>
+  <object id="114" name="circle" type="P" x="207" y="54" width="9" height="9"/>
+  <object id="115" name="circle" type="P" x="270" y="54" width="9" height="9"/>
+  <object id="116" name="circle" type="P" x="279" y="54" width="9" height="9"/>
+  <object id="117" name="circle" type="P" x="297" y="54" width="9" height="9"/>
+  <object id="118" name="circle" type="P" x="288" y="54" width="9" height="9"/>
+  <object id="119" name="circle" type="P" x="252" y="54" width="9" height="9"/>
+  <object id="120" name="circle" type="P" x="261" y="54" width="9" height="9"/>
+  <object id="121" name="circle" type="P" x="243" y="54" width="9" height="9"/>
+  <object id="122" name="circle" type="P" x="234" y="54" width="9" height="9"/>
+  <object id="123" name="circle" type="P" x="234" y="72" width="9" height="9"/>
+  <object id="124" name="circle" type="P" x="243" y="72" width="9" height="9"/>
+  <object id="125" name="circle" type="P" x="261" y="72" width="9" height="9"/>
+  <object id="126" name="circle" type="P" x="252" y="72" width="9" height="9"/>
+  <object id="127" name="circle" type="P" x="288" y="72" width="9" height="9"/>
+  <object id="128" name="circle" type="P" x="297" y="72" width="9" height="9"/>
+  <object id="129" name="circle" type="P" x="279" y="72" width="9" height="9"/>
+  <object id="130" name="circle" type="P" x="270" y="72" width="9" height="9"/>
+  <object id="131" name="circle" type="P" x="207" y="72" width="9" height="9"/>
+  <object id="132" name="circle" type="P" x="225" y="72" width="9" height="9"/>
+  <object id="133" name="circle" type="P" x="216" y="72" width="9" height="9"/>
+  <object id="134" name="circle" type="P" x="306" y="72" width="9" height="9"/>
+  <object id="135" name="circle" type="P" x="315" y="72" width="9" height="9"/>
+  <object id="136" name="circle" type="P" x="315" y="63" width="9" height="9"/>
+  <object id="137" name="circle" type="P" x="306" y="63" width="9" height="9"/>
+  <object id="138" name="circle" type="P" x="216" y="63" width="9" height="9"/>
+  <object id="139" name="circle" type="P" x="225" y="63" width="9" height="9"/>
+  <object id="140" name="circle" type="P" x="207" y="63" width="9" height="9"/>
+  <object id="141" name="circle" type="P" x="270" y="63" width="9" height="9"/>
+  <object id="142" name="circle" type="P" x="279" y="63" width="9" height="9"/>
+  <object id="143" name="circle" type="P" x="297" y="63" width="9" height="9"/>
+  <object id="144" name="circle" type="P" x="288" y="63" width="9" height="9"/>
+  <object id="145" name="circle" type="P" x="252" y="63" width="9" height="9"/>
+  <object id="146" name="circle" type="P" x="261" y="63" width="9" height="9"/>
+  <object id="147" name="circle" type="P" x="243" y="63" width="9" height="9"/>
+  <object id="148" name="circle" type="P" x="234" y="63" width="9" height="9"/>
+  <object id="149" name="circle" type="P" x="315" y="108" width="9" height="9"/>
+  <object id="150" name="circle" type="P" x="306" y="108" width="9" height="9"/>
+  <object id="151" name="circle" type="P" x="216" y="108" width="9" height="9"/>
+  <object id="152" name="circle" type="P" x="225" y="108" width="9" height="9"/>
+  <object id="153" name="circle" type="P" x="207" y="108" width="9" height="9"/>
+  <object id="154" name="circle" type="P" x="270" y="108" width="9" height="9"/>
+  <object id="155" name="circle" type="P" x="279" y="108" width="9" height="9"/>
+  <object id="156" name="circle" type="P" x="297" y="108" width="9" height="9"/>
+  <object id="157" name="circle" type="P" x="288" y="108" width="9" height="9"/>
+  <object id="158" name="circle" type="P" x="252" y="108" width="9" height="9"/>
+  <object id="159" name="circle" type="P" x="261" y="108" width="9" height="9"/>
+  <object id="160" name="circle" type="P" x="243" y="108" width="9" height="9"/>
+  <object id="161" name="circle" type="P" x="234" y="108" width="9" height="9"/>
+  <object id="162" name="circle" type="P" x="234" y="99" width="9" height="9"/>
+  <object id="163" name="circle" type="P" x="243" y="99" width="9" height="9"/>
+  <object id="164" name="circle" type="P" x="261" y="99" width="9" height="9"/>
+  <object id="165" name="circle" type="P" x="252" y="99" width="9" height="9"/>
+  <object id="166" name="circle" type="P" x="288" y="99" width="9" height="9"/>
+  <object id="167" name="circle" type="P" x="297" y="99" width="9" height="9"/>
+  <object id="168" name="circle" type="P" x="279" y="99" width="9" height="9"/>
+  <object id="169" name="circle" type="P" x="270" y="99" width="9" height="9"/>
+  <object id="170" name="circle" type="P" x="207" y="99" width="9" height="9"/>
+  <object id="171" name="circle" type="P" x="225" y="99" width="9" height="9"/>
+  <object id="172" name="circle" type="P" x="216" y="99" width="9" height="9"/>
+  <object id="173" name="circle" type="P" x="306" y="99" width="9" height="9"/>
+  <object id="174" name="circle" type="P" x="315" y="99" width="9" height="9"/>
+  <object id="175" name="circle" type="P" x="234" y="90" width="9" height="9"/>
+  <object id="176" name="circle" type="P" x="243" y="90" width="9" height="9"/>
+  <object id="177" name="circle" type="P" x="261" y="90" width="9" height="9"/>
+  <object id="178" name="circle" type="P" x="252" y="90" width="9" height="9"/>
+  <object id="179" name="circle" type="P" x="288" y="90" width="9" height="9"/>
+  <object id="180" name="circle" type="P" x="297" y="90" width="9" height="9"/>
+  <object id="181" name="circle" type="P" x="279" y="90" width="9" height="9"/>
+  <object id="182" name="circle" type="P" x="270" y="90" width="9" height="9"/>
+  <object id="183" name="circle" type="P" x="207" y="90" width="9" height="9"/>
+  <object id="184" name="circle" type="P" x="225" y="90" width="9" height="9"/>
+  <object id="185" name="circle" type="P" x="216" y="90" width="9" height="9"/>
+  <object id="186" name="circle" type="P" x="306" y="90" width="9" height="9"/>
+  <object id="187" name="circle" type="P" x="315" y="90" width="9" height="9"/>
+  <object id="188" name="circle" type="P" x="315" y="81" width="9" height="9"/>
+  <object id="189" name="circle" type="P" x="306" y="81" width="9" height="9"/>
+  <object id="190" name="circle" type="P" x="216" y="81" width="9" height="9"/>
+  <object id="191" name="circle" type="P" x="225" y="81" width="9" height="9"/>
+  <object id="192" name="circle" type="P" x="207" y="81" width="9" height="9"/>
+  <object id="193" name="circle" type="P" x="270" y="81" width="9" height="9"/>
+  <object id="194" name="circle" type="P" x="279" y="81" width="9" height="9"/>
+  <object id="195" name="circle" type="P" x="297" y="81" width="9" height="9"/>
+  <object id="196" name="circle" type="P" x="288" y="81" width="9" height="9"/>
+  <object id="197" name="circle" type="P" x="252" y="81" width="9" height="9"/>
+  <object id="198" name="circle" type="P" x="261" y="81" width="9" height="9"/>
+  <object id="199" name="circle" type="P" x="243" y="81" width="9" height="9"/>
+  <object id="200" name="circle" type="P" x="234" y="81" width="9" height="9"/>
+  <object id="201" name="circle" type="P" x="234" y="117" width="9" height="9"/>
+  <object id="202" name="circle" type="P" x="243" y="117" width="9" height="9"/>
+  <object id="203" name="circle" type="P" x="261" y="117" width="9" height="9"/>
+  <object id="204" name="circle" type="P" x="252" y="117" width="9" height="9"/>
+  <object id="205" name="circle" type="P" x="288" y="117" width="9" height="9"/>
+  <object id="206" name="circle" type="P" x="297" y="117" width="9" height="9"/>
+  <object id="207" name="circle" type="P" x="279" y="117" width="9" height="9"/>
+  <object id="208" name="circle" type="P" x="270" y="117" width="9" height="9"/>
+  <object id="209" name="circle" type="P" x="207" y="117" width="9" height="9"/>
+  <object id="210" name="circle" type="P" x="225" y="117" width="9" height="9"/>
+  <object id="211" name="circle" type="P" x="216" y="117" width="9" height="9"/>
+  <object id="212" name="circle" type="P" x="306" y="117" width="9" height="9"/>
+  <object id="213" name="circle" type="P" x="315" y="117" width="9" height="9"/>
+  <object id="214" name="circle" type="P" x="225" y="126" width="9" height="9"/>
+  <object id="215" name="circle" type="P" x="270" y="126" width="9" height="9"/>
+  <object id="216" name="circle" type="P" x="279" y="126" width="9" height="9"/>
+  <object id="217" name="circle" type="P" x="252" y="126" width="9" height="9"/>
+  <object id="218" name="circle" type="P" x="261" y="126" width="9" height="9"/>
+  <object id="219" name="circle" type="P" x="243" y="126" width="9" height="9"/>
+  <object id="220" name="circle" type="P" x="234" y="126" width="9" height="9"/>
+  <object id="221" name="circle" type="P" x="261" y="135" width="9" height="9"/>
+  <object id="222" name="circle" type="P" x="252" y="135" width="9" height="9"/>
+  <object id="223" name="circle" type="P" x="198" y="153" width="9" height="9"/>
+  <object id="224" name="circle" type="P" x="207" y="153" width="9" height="9"/>
+  <object id="225" name="circle" type="P" x="225" y="153" width="9" height="9"/>
+  <object id="226" name="circle" type="P" x="216" y="153" width="9" height="9"/>
+  <object id="227" name="circle" type="P" x="180" y="153" width="9" height="9"/>
+  <object id="228" name="circle" type="P" x="189" y="153" width="9" height="9"/>
+  <object id="229" name="circle" type="P" x="171" y="153" width="9" height="9"/>
+  <object id="230" name="circle" type="P" x="162" y="153" width="9" height="9"/>
+  <object id="231" name="circle" type="P" x="189" y="144" width="9" height="9"/>
+  <object id="232" name="circle" type="P" x="198" y="144" width="9" height="9"/>
+  <object id="233" name="circle" type="P" x="180" y="117" width="9" height="9"/>
+  <object id="234" name="circle" type="P" x="180" y="108" width="9" height="9"/>
+  <object id="235" name="circle" type="P" x="180" y="99" width="9" height="9"/>
+  <object id="236" name="circle" type="P" x="180" y="90" width="9" height="9"/>
+  <object id="237" name="circle" type="P" x="180" y="81" width="9" height="9"/>
+  <object id="238" name="circle" type="P" x="180" y="72" width="9" height="9"/>
+  <object id="239" name="circle" type="P" x="171" y="117" width="9" height="9"/>
+  <object id="240" name="circle" type="P" x="171" y="108" width="9" height="9"/>
+  <object id="241" name="circle" type="P" x="171" y="99" width="9" height="9"/>
+  <object id="242" name="circle" type="P" x="171" y="90" width="9" height="9"/>
+  <object id="243" name="circle" type="P" x="171" y="81" width="9" height="9"/>
+  <object id="244" name="circle" type="P" x="162" y="126" width="9" height="9"/>
+  <object id="245" name="circle" type="P" x="162" y="117" width="9" height="9"/>
+  <object id="246" name="circle" type="P" x="162" y="108" width="9" height="9"/>
+  <object id="247" name="circle" type="P" x="162" y="99" width="9" height="9"/>
+  <object id="248" name="circle" type="P" x="162" y="90" width="9" height="9"/>
+  <object id="249" name="circle" type="P" x="162" y="81" width="9" height="9"/>
+  <object id="252" name="circle" type="P" x="144" y="81" width="9" height="9"/>
+  <object id="253" name="circle" type="P" x="153" y="81" width="9" height="9"/>
+  <object id="254" name="circle" type="P" x="135" y="90" width="9" height="9"/>
+  <object id="255" name="circle" type="P" x="126" y="90" width="9" height="9"/>
+  <object id="256" name="circle" type="P" x="135" y="81" width="9" height="9"/>
+  <object id="257" name="circle" type="P" x="126" y="81" width="9" height="9"/>
+  <object id="258" name="circle" type="P" x="108" y="81" width="9" height="9"/>
+  <object id="259" name="circle" type="P" x="117" y="81" width="9" height="9"/>
+  <object id="260" name="circle" type="P" x="108" y="72" width="9" height="9"/>
+  <object id="261" name="circle" type="P" x="117" y="72" width="9" height="9"/>
+  <object id="262" name="circle" type="P" x="99" y="81" width="9" height="9"/>
+  <object id="263" name="circle" type="P" x="90" y="81" width="9" height="9"/>
+  <object id="264" name="circle" type="P" x="99" y="72" width="9" height="9"/>
+  <object id="265" name="circle" type="P" x="90" y="72" width="9" height="9"/>
+  <object id="266" name="circle" type="P" x="81" y="81" width="9" height="9"/>
+  <object id="267" name="circle" type="P" x="72" y="81" width="9" height="9"/>
+  <object id="268" name="circle" type="P" x="81" y="72" width="9" height="9"/>
+  <object id="269" name="circle" type="P" x="72" y="72" width="9" height="9"/>
+  <object id="270" name="circle" type="P" x="36" y="117" width="9" height="9"/>
+  <object id="271" name="circle" type="P" x="45" y="117" width="9" height="9"/>
+  <object id="272" name="circle" type="P" x="36" y="108" width="9" height="9"/>
+  <object id="273" name="circle" type="P" x="45" y="108" width="9" height="9"/>
+  <object id="274" name="circle" type="P" x="54" y="117" width="9" height="9"/>
+  <object id="275" name="circle" type="P" x="63" y="117" width="9" height="9"/>
+  <object id="276" name="circle" type="P" x="54" y="108" width="9" height="9"/>
+  <object id="277" name="circle" type="P" x="63" y="108" width="9" height="9"/>
+  <object id="278" name="circle" type="P" x="72" y="117" width="9" height="9"/>
+  <object id="279" name="circle" type="P" x="81" y="117" width="9" height="9"/>
+  <object id="280" name="circle" type="P" x="72" y="108" width="9" height="9"/>
+  <object id="281" name="circle" type="P" x="81" y="108" width="9" height="9"/>
+  <object id="282" name="circle" type="P" x="90" y="117" width="9" height="9"/>
+  <object id="283" name="circle" type="P" x="99" y="117" width="9" height="9"/>
+  <object id="284" name="circle" type="P" x="90" y="108" width="9" height="9"/>
+  <object id="285" name="circle" type="P" x="99" y="108" width="9" height="9"/>
+  <object id="286" name="circle" type="P" x="108" y="126" width="9" height="9"/>
+  <object id="287" name="circle" type="P" x="117" y="126" width="9" height="9"/>
+  <object id="288" name="circle" type="P" x="108" y="117" width="9" height="9"/>
+  <object id="289" name="circle" type="P" x="117" y="117" width="9" height="9"/>
+  <object id="290" name="circle" type="P" x="126" y="126" width="9" height="9"/>
+  <object id="291" name="circle" type="P" x="135" y="126" width="9" height="9"/>
+  <object id="292" name="circle" type="P" x="126" y="117" width="9" height="9"/>
+  <object id="293" name="circle" type="P" x="135" y="117" width="9" height="9"/>
+  <object id="294" name="circle" type="P" x="144" y="126" width="9" height="9"/>
+  <object id="295" name="circle" type="P" x="153" y="126" width="9" height="9"/>
+  <object id="296" name="circle" type="P" x="144" y="117" width="9" height="9"/>
+  <object id="297" name="circle" type="P" x="153" y="117" width="9" height="9"/>
+  <object id="298" name="circle" type="P" x="135" y="135" width="9" height="9"/>
+  <object id="299" name="circle" type="P" x="126" y="135" width="9" height="9"/>
+  <object id="300" name="circle" type="P" x="72" y="153" width="9" height="9"/>
+  <object id="301" name="circle" type="P" x="81" y="153" width="9" height="9"/>
+  <object id="302" name="circle" type="P" x="90" y="153" width="9" height="9"/>
+  <object id="303" name="circle" type="P" x="72" y="144" width="9" height="9"/>
+  <object id="304" name="circle" type="P" x="144" y="54" width="9" height="9"/>
+  <object id="305" name="circle" type="P" x="153" y="54" width="9" height="9"/>
+  <object id="308" name="circle" type="P" x="108" y="81" width="9" height="9"/>
+  <object id="309" name="circle" type="P" x="117" y="81" width="9" height="9"/>
+  <object id="316" name="checkpoint" x="148.5" y="103.5" width="9" height="9"/>
+  <object id="317" name="circle" type="N" x="99" y="117" width="9" height="9">
+   <properties>
+    <property name="max_x" type="float" value="0"/>
+    <property name="max_y" type="float" value="162"/>
+    <property name="min_x" type="float" value="0"/>
+    <property name="min_y" type="float" value="45"/>
+    <property name="speed" type="int" value="100"/>
+    <property name="vx" type="int" value="0"/>
+    <property name="vy" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="318" name="circle" type="N" x="90" y="117" width="9" height="9">
+   <properties>
+    <property name="max_x" type="float" value="0"/>
+    <property name="max_y" type="float" value="162"/>
+    <property name="min_x" type="float" value="0"/>
+    <property name="min_y" type="float" value="45"/>
+    <property name="speed" type="int" value="100"/>
+    <property name="vx" type="int" value="0"/>
+    <property name="vy" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="319" name="circle" type="N" x="189" y="117" width="9" height="9">
+   <properties>
+    <property name="max_x" type="float" value="0"/>
+    <property name="max_y" type="float" value="162"/>
+    <property name="min_x" type="float" value="0"/>
+    <property name="min_y" type="float" value="45"/>
+    <property name="speed" type="int" value="100"/>
+    <property name="vx" type="int" value="0"/>
+    <property name="vy" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="320" name="circle" type="N" x="198" y="117" width="9" height="9">
+   <properties>
+    <property name="max_x" type="float" value="0"/>
+    <property name="max_y" type="float" value="162"/>
+    <property name="min_x" type="float" value="0"/>
+    <property name="min_y" type="float" value="45"/>
+    <property name="speed" type="int" value="100"/>
+    <property name="vx" type="int" value="0"/>
+    <property name="vy" type="int" value="1"/>
+   </properties>
+  </object>
+  <object id="321" name="circle" type="N" x="261" y="90" width="9" height="9">
+   <properties>
+    <property name="max_x" type="float" value="0"/>
+    <property name="max_y" type="float" value="162"/>
+    <property name="min_x" type="float" value="0"/>
+    <property name="min_y" type="float" value="45"/>
+    <property name="speed" type="int" value="100"/>
+    <property name="vx" type="int" value="0"/>
+    <property name="vy" type="int" value="-1"/>
+   </properties>
+  </object>
+  <object id="322" name="circle" type="N" x="252" y="90" width="9" height="9">
+   <properties>
+    <property name="max_x" type="float" value="0"/>
+    <property name="max_y" type="float" value="162"/>
+    <property name="min_x" type="float" value="0"/>
+    <property name="min_y" type="float" value="45"/>
+    <property name="speed" type="int" value="100"/>
+    <property name="vx" type="int" value="0"/>
+    <property name="vy" type="int" value="-1"/>
+   </properties>
+  </object>
+  <object id="323" name="circle" type="N" x="144" y="90" width="9" height="9">
+   <properties>
+    <property name="max_x" type="float" value="0"/>
+    <property name="max_y" type="float" value="162"/>
+    <property name="min_x" type="float" value="0"/>
+    <property name="min_y" type="float" value="45"/>
+    <property name="speed" type="int" value="100"/>
+    <property name="vx" type="int" value="0"/>
+    <property name="vy" type="int" value="-1"/>
+   </properties>
+  </object>
+  <object id="324" name="circle" type="N" x="153" y="90" width="9" height="9">
+   <properties>
+    <property name="max_x" type="float" value="0"/>
+    <property name="max_y" type="float" value="162"/>
+    <property name="min_x" type="float" value="0"/>
+    <property name="min_y" type="float" value="45"/>
+    <property name="speed" type="int" value="100"/>
+    <property name="vx" type="int" value="0"/>
+    <property name="vy" type="int" value="-1"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="5" name="final_area">
+  <object id="2" name="final_area" x="36" y="126" width="36" height="36"/>
+ </objectgroup>
+</map>
